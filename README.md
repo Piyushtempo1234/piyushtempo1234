@@ -1,4 +1,4 @@
-# Hi, I am [Your Full Name]!
+# Hi, I am [Piyush Bindal]!
 
 ## About Me
 
